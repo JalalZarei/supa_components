@@ -1,0 +1,1 @@
+enum ButtonVariant { primary, destructive, outline, ghost, link }
